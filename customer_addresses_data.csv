@@ -1,0 +1,101 @@
+SSN,Sname,Snum,City,Pcode
+100-00-0001,Yonge St,101,Toronto,M4W2L1
+100-00-0002,Bloor St W,202,Toronto,M5S1T8
+100-00-0003,Queen St W,303,Toronto,M5V2B6
+100-00-0004,King St E,404,Toronto,M5C1G3
+100-00-0005,Spadina Ave,505,Toronto,M5T2E4
+100-00-0006,Bay St,606,Toronto,M5J2N8
+100-00-0007,Dundas St W,707,Toronto,M5T1G4
+100-00-0008,College St,808,Toronto,M5T1R7
+100-00-0009,Front St W,909,Toronto,M5J1E6
+100-00-0010,Richmond St W,110,Toronto,M5H2N2
+100-00-0011,Adelaide St W,111,Toronto,M5H1T1
+100-00-0012,King St W,112,Toronto,M5V1M3
+100-00-0013,Queen St E,113,Toronto,M5C2B5
+100-00-0014,Danforth Ave,114,Toronto,M4K1N2
+100-00-0015,St Clair Ave W,115,Toronto,M6C1C4
+100-00-0016,Eglington Ave W,116,Toronto,M5N1A1
+100-00-0017,Lawrence Ave W,117,Toronto,M6A1A2
+100-00-0018,Sheppard Ave E,118,North York,M2N5N1
+100-00-0019,Finch Ave W,119,North York,M3J2G6
+100-00-0020,Don Mills Rd,120,North York,M3C1V4
+100-00-0021,Bathurst St,121,Toronto,M5R3G5
+100-00-0022,Dufferin St,122,Toronto,M6H3K4
+100-00-0023,Keele St,123,Toronto,M6N3E1
+100-00-0024,Jane St,124,Toronto,M6N4B3
+100-00-0025,Wilson Ave,125,North York,M3H1S6
+100-00-0026,York Mills Rd,126,North York,M2L1L2
+100-00-0027,Leslie St,127,North York,M2K1E6
+100-00-0028,Victoria Park Ave,128,Scarborough,M1L2T3
+100-00-0029,Midland Ave,129,Scarborough,M1P3B6
+100-00-0030,Markham Rd,130,Scarborough,M1H2Y5
+100-00-0031,McCowan Rd,131,Scarborough,M1S3B4
+100-00-0032,Brimley Rd,132,Scarborough,M1J1A7
+100-00-0033,Birchmount Rd,133,Scarborough,M1K1M3
+100-00-0034,Warden Ave,134,Scarborough,M1L3Z2
+100-00-0035,Kingston Rd,135,Scarborough,M1N1T7
+100-00-0036,Lawrence Ave E,136,Scarborough,M1R2Y8
+100-00-0037,Ellesmere Rd,137,Scarborough,M1P2Y3
+100-00-0038,Sheppard Ave W,138,North York,M3H2S1
+100-00-0039,Albion Rd,139,Etobicoke,M9V1A1
+100-00-0040,Dixon Rd,140,Etobicoke,M9W1J5
+100-00-0041,Royal York Rd,141,Etobicoke,M9P2B2
+100-00-0042,Islington Ave,142,Etobicoke,M9A3L2
+100-00-0043,Kipling Ave,143,Etobicoke,M9B3L9
+100-00-0044,Burnhamthorpe Rd,144,Etobicoke,M9C2A2
+100-00-0045,Lakeshore Blvd W,145,Etobicoke,M8V1C2
+100-00-0046,Park Lawn Rd,146,Etobicoke,M8Y3H8
+100-00-0047,Bloor St E,147,Toronto,M4W1A8
+100-00-0048,Mount Pleasant Rd,148,Toronto,M4P2L4
+100-00-0049,Avenue Rd,149,Toronto,M5R2G2
+100-00-0050,Jarvis St,150,Toronto,M5B2C2
+100-00-0051,Church St,151,Toronto,M4Y2C5
+100-00-0052,Parliament St,152,Toronto,M5A3A4
+100-00-0053,Sherbourne St,153,Toronto,M5A2R1
+100-00-0054,Broadview Ave,154,Toronto,M4K2N4
+100-00-0055,Coxwell Ave,155,Toronto,M4L3B2
+100-00-0056,Greenwood Ave,156,Toronto,M4L2R5
+100-00-0057,Pape Ave,157,Toronto,M4K3S5
+100-00-0058,Woodbine Ave,158,Toronto,M4L3P1
+100-00-0059,Ossington Ave,159,Toronto,M6J2Z5
+100-00-0060,Lansdowne Ave,160,Toronto,M6H3Y1
+100-00-0061,Roncesvalles Ave,161,Toronto,M6R2L5
+100-00-0062,High Park Ave,162,Toronto,M6P2S3
+100-00-0063,Bathurst St,163,Toronto,M5S2R4
+100-00-0064,Dufferin St,164,Toronto,M6K1T6
+100-00-0065,Keele St,165,Toronto,M6P2K6
+100-00-0066,Jane St,166,Toronto,M6L2K1
+100-00-0067,Weston Rd,167,York,M9N1V8
+100-00-0068,St Clair Ave E,168,Toronto,M4T1N6
+100-00-0069,Millwood Rd,169,Toronto,M4S1J9
+100-00-0070,Overlea Blvd,170,East York,M4H1A4
+100-00-0071,Donlands Ave,171,Toronto,M4J3S2
+100-00-0072,Victoria Park Ave,172,Scarborough,M1L4A1
+100-00-0073,Pharmacy Ave,173,Scarborough,M1L3H1
+100-00-0074,Birchmount Rd,174,Scarborough,M1K1R2
+100-00-0075,Midland Ave,175,Scarborough,M1P4Z2
+100-00-0076,Brimley Rd,176,Scarborough,M1J2E5
+100-00-0077,Markham Rd,177,Scarborough,M1H3C3
+100-00-0078,McCowan Rd,178,Scarborough,M1S5C7
+100-00-0079,Bayview Ave,179,North York,M2K1E2
+100-00-0080,Yonge St,180,North York,M2N6N4
+100-00-0081,Sheppard Ave E,181,North York,M2N7K2
+100-00-0082,Finch Ave E,182,North York,M2J2X2
+100-00-0083,Don Mills Rd,183,North York,M3B3K4
+100-00-0084,Leslie St,184,North York,M2K2C4
+100-00-0085,Steeles Ave W,185,North York,M3J2Z2
+100-00-0086,Wilson Ave,186,North York,M3H5Y6
+100-00-0087,Lawrence Ave W,187,Toronto,M6A1C3
+100-00-0088,Eglinton Ave W,188,Toronto,M6E2G1
+100-00-0089,St Clair Ave W,189,Toronto,M6C1B7
+100-00-0090,Bloor St W,190,Toronto,M6P3L4
+100-00-0091,Dundas St W,191,Toronto,M6J1V2
+100-00-0092,Queen St W,192,Toronto,M6J1E5
+100-00-0093,King St W,193,Toronto,M5V1J5
+100-00-0094,Front St W,194,Toronto,M5J2N8
+100-00-0095,Spadina Ave,195,Toronto,M5T2G3
+100-00-0096,Bay St,196,Toronto,M5G2C8
+100-00-0097,University Ave,197,Toronto,M5G1L7
+100-00-0098,Jarvis St,198,Toronto,M5B2C2
+100-00-0099,Church St,199,Toronto,M4Y2C5
+100-00-0100,Adelaide St W,200,Toronto,M5H1T1

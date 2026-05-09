@@ -1,0 +1,110 @@
+DateIssued,SSN,ProductName,CompanyName,AmountUsed,Paid
+2025-10-15,100-00-0001,Electricity,Central Utility,350.5,1
+2025-11-10,100-00-0002,Water,Premium Utility,25.2,1
+2025-12-05,100-00-0003,Natural Gas,Utility United,120.8,0
+2026-01-20,100-00-0004,Sewerage,Central Utility,18.5,1
+2026-02-18,100-00-0005,Electricity,Premium Utility,420.1,0
+2026-03-12,100-00-0006,Water,Utility United,30.0,1
+2025-10-25,100-00-0007,Natural Gas,Central Utility,98.3,1
+2025-11-14,100-00-0008,Sewerage,Premium Utility,22.1,0
+2025-12-01,100-00-0009,Electricity,Utility United,310.6,1
+2026-01-30,100-00-0010,Water,Central Utility,27.4,1
+
+2026-02-05,100-00-0011,Natural Gas,Premium Utility,135.2,0
+2026-03-08,100-00-0012,Sewerage,Utility United,19.3,1
+2025-10-18,100-00-0013,Electricity,Central Utility,290.0,1
+2025-11-22,100-00-0014,Water,Premium Utility,31.8,0
+2025-12-11,100-00-0015,Natural Gas,Utility United,110.5,1
+2026-01-27,100-00-0016,Sewerage,Central Utility,17.7,1
+2026-02-16,100-00-0017,Electricity,Premium Utility,405.9,0
+2026-03-03,100-00-0018,Water,Utility United,28.6,1
+2025-10-21,100-00-0019,Natural Gas,Central Utility,102.4,1
+2025-11-12,100-00-0020,Sewerage,Premium Utility,21.5,0
+
+2025-12-06,100-00-0021,Electricity,Utility United,275.3,1
+2026-01-29,100-00-0022,Water,Central Utility,26.7,1
+2026-02-08,100-00-0023,Natural Gas,Premium Utility,140.9,0
+2026-03-10,100-00-0024,Sewerage,Utility United,18.9,1
+2025-10-17,100-00-0025,Electricity,Central Utility,330.2,1
+2025-11-25,100-00-0026,Water,Premium Utility,29.5,0
+2025-12-02,100-00-0027,Natural Gas,Utility United,115.0,1
+2026-01-24,100-00-0028,Sewerage,Central Utility,20.4,1
+2026-02-19,100-00-0029,Electricity,Premium Utility,390.7,0
+2026-03-07,100-00-0030,Water,Utility United,27.8,1
+
+2025-10-16,100-00-0031,Natural Gas,Central Utility,99.9,1
+2025-11-11,100-00-0032,Sewerage,Premium Utility,23.0,0
+2025-12-04,100-00-0033,Electricity,Utility United,305.5,1
+2026-01-28,100-00-0034,Water,Central Utility,26.3,1
+2026-02-21,100-00-0035,Natural Gas,Premium Utility,132.6,0
+2026-03-09,100-00-0036,Sewerage,Utility United,19.7,1
+2025-10-22,100-00-0037,Electricity,Central Utility,315.8,1
+2025-11-13,100-00-0038,Water,Premium Utility,30.1,0
+2025-12-01,100-00-0039,Natural Gas,Utility United,108.2,1
+2026-01-31,100-00-0040,Sewerage,Central Utility,18.2,1
+
+2026-02-06,100-00-0041,Electricity,Premium Utility,410.4,0
+2026-03-05,100-00-0042,Water,Utility United,29.3,1
+2025-10-19,100-00-0043,Natural Gas,Central Utility,101.7,1
+2025-11-23,100-00-0044,Sewerage,Premium Utility,22.6,0
+2025-12-08,100-00-0045,Electricity,Utility United,295.0,1
+2026-01-26,100-00-0046,Water,Central Utility,27.0,1
+2026-02-17,100-00-0047,Natural Gas,Premium Utility,138.8,0
+2026-03-02,100-00-0048,Sewerage,Utility United,20.0,1
+2025-10-23,100-00-0049,Electricity,Central Utility,340.9,1
+2025-11-15,100-00-0050,Water,Premium Utility,31.0,0
+
+2025-12-06,100-00-0051,Natural Gas,Utility United,112.4,1
+2026-01-18,100-00-0052,Sewerage,Central Utility,19.1,1
+2026-02-20,100-00-0053,Electricity,Premium Utility,399.3,0
+2026-03-11,100-00-0054,Water,Utility United,28.9,1
+2025-10-27,100-00-0055,Natural Gas,Central Utility,97.5,1
+2025-11-14,100-00-0056,Sewerage,Premium Utility,21.9,0
+2025-12-03,100-00-0057,Electricity,Utility United,285.7,1
+2026-01-30,100-00-0058,Water,Central Utility,26.5,1
+2026-02-09,100-00-0059,Natural Gas,Premium Utility,134.1,0
+2026-03-07,100-00-0060,Sewerage,Utility United,18.6,1
+
+2025-10-21,100-00-0061,Electricity,Central Utility,320.2,1
+2025-11-16,100-00-0062,Water,Premium Utility,30.7,0
+2025-12-04,100-00-0063,Natural Gas,Utility United,109.6,1
+2026-01-25,100-00-0064,Sewerage,Central Utility,20.2,1
+2026-02-22,100-00-0065,Electricity,Premium Utility,412.8,0
+2026-03-10,100-00-0066,Water,Utility United,29.8,1
+2025-10-17,100-00-0067,Natural Gas,Central Utility,103.3,1
+2025-11-12,100-00-0068,Sewerage,Premium Utility,22.4,0
+2025-12-01,100-00-0069,Electricity,Utility United,300.6,1
+2026-01-29,100-00-0070,Water,Central Utility,27.2,1
+
+2026-02-07,100-00-0071,Natural Gas,Premium Utility,136.0,0
+2026-03-06,100-00-0072,Sewerage,Utility United,19.8,1
+2025-10-20,100-00-0073,Electricity,Central Utility,310.1,1
+2025-11-24,100-00-0074,Water,Premium Utility,31.5,0
+2025-12-09,100-00-0075,Natural Gas,Utility United,111.9,1
+2026-01-26,100-00-0076,Sewerage,Central Utility,18.3,1
+2026-02-18,100-00-0077,Electricity,Premium Utility,407.6,0
+2026-03-02,100-00-0078,Water,Utility United,28.4,1
+2025-10-22,100-00-0079,Natural Gas,Central Utility,100.8,1
+2025-11-13,100-00-0080,Sewerage,Premium Utility,21.7,0
+
+2025-12-05,100-00-0081,Electricity,Utility United,292.3,1
+2026-01-31,100-00-0082,Water,Central Utility,26.9,1
+2026-02-10,100-00-0083,Natural Gas,Premium Utility,137.5,0
+2026-03-08,100-00-0084,Sewerage,Utility United,19.4,1
+2025-10-19,100-00-0085,Electricity,Central Utility,335.6,1
+2025-11-21,100-00-0086,Water,Premium Utility,30.2,0
+2025-12-11,100-00-0087,Natural Gas,Utility United,113.7,1
+2026-01-27,100-00-0088,Sewerage,Central Utility,20.1,1
+2026-02-15,100-00-0089,Electricity,Premium Utility,395.2,0
+2026-03-03,100-00-0090,Water,Utility United,27.6,1
+
+2025-10-23,100-00-0091,Natural Gas,Central Utility,102.9,1
+2025-11-17,100-00-0092,Sewerage,Premium Utility,22.8,0
+2025-12-06,100-00-0093,Electricity,Utility United,298.7,1
+2026-01-28,100-00-0094,Water,Central Utility,26.8,1
+2026-02-22,100-00-0095,Natural Gas,Premium Utility,139.2,0
+2026-03-10,100-00-0096,Sewerage,Utility United,19.6,1
+2025-10-18,100-00-0097,Electricity,Central Utility,325.4,1
+2025-11-14,100-00-0098,Water,Premium Utility,30.9,0
+2025-12-02,100-00-0099,Natural Gas,Utility United,110.3,1
+2026-01-30,100-00-0100,Sewerage,Central Utility,18.7,1
